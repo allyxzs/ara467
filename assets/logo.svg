@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 467 Protocolo: manipulador de telégrafo sobre fita perfurada">
+  <rect width="240" height="240" rx="28" fill="#2e2114"/>
+  <rect x="14" y="30" width="212" height="40" fill="#f7efdb"/>
+  <g fill="#2e2114">
+    <circle cx="42" cy="50" r="9"/><circle cx="86" cy="50" r="9"/><circle cx="130" cy="50" r="9"/>
+    <circle cx="174" cy="50" r="9"/><circle cx="208" cy="50" r="7"/>
+  </g>
+  <g fill="#f7efdb" font-family="Georgia, serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="42" y="54">1</text><text x="86" y="54">3</text><text x="130" y="54">4</text><text x="174" y="54">5</text>
+  </g>
+  <rect x="34" y="188" width="172" height="16" rx="4" fill="#5d4630"/>
+  <rect x="52" y="150" width="118" height="10" rx="5" fill="#c9a227"/>
+  <ellipse cx="178" cy="140" rx="24" ry="13" fill="#17100a"/>
+  <rect x="166" y="146" width="24" height="10" fill="#17100a"/>
+  <circle cx="56" cy="160" r="11" fill="#8a6d1f"/>
+  <circle cx="56" cy="160" r="4" fill="#2e2114"/>
+  <rect x="178" y="160" width="20" height="28" fill="#8a6d1f"/>
+  <circle cx="188" cy="156" r="8" fill="#c9a227"/>
+  <text x="120" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="17" letter-spacing="3" fill="#e8d9b0">467 · PROTOCOLO</text>
+</svg>

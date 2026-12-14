@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Achados do ARA 467 Protocolo na demo">
+<rect width="820" height="460" fill="#efe3c8"/>
+<rect x="0" y="26" width="820" height="34" fill="#f7efdb" stroke="#c9b48a"/>
+<circle cx="18" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="52" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="86" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="120" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="154" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="188" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="222" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="256" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="290" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="324" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="358" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="392" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="426" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="460" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="494" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="528" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="562" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="596" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="630" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="664" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="698" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="732" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="766" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<circle cx="800" cy="43" r="6" fill="#efe3c8" stroke="#a98f5f"/>
+<text x="48" y="112" font-family="Georgia, serif" font-size="30" fill="#3a2c1c">ARA 467 · Protocolo</text>
+<text x="48" y="140" font-family="Georgia, serif" font-size="16" fill="#6b573c">demo antes → depois · nota 26/100 · CONTRATO ROMPIDO · 9 achados</text>
+<text x="48" y="192" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">crítico</text>
+<rect x="150" y="176" width="105" height="20" fill="#8e2f22"/>
+<text x="263" y="192" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">1</text>
+<text x="48" y="230" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">alto</text>
+<rect x="150" y="214" width="420" height="20" fill="#b4551f"/>
+<text x="578" y="230" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">4</text>
+<text x="48" y="268" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">médio</text>
+<rect x="150" y="252" width="210" height="20" fill="#c08a1e"/>
+<text x="368" y="268" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">2</text>
+<text x="48" y="306" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">baixo</text>
+<rect x="150" y="290" width="210" height="20" fill="#5d6b4f"/>
+<text x="368" y="306" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">2</text>
+<text x="48" y="342" font-family="Georgia, serif" font-size="16" fill="#3a2c1c">compatibilidade atingida:</text>
+<text x="48" y="386" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">wire</text>
+<rect x="150" y="370" width="300" height="20" fill="#7a5c33"/>
+<text x="458" y="386" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">5</text>
+<text x="48" y="424" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">fonte</text>
+<rect x="150" y="408" width="240" height="20" fill="#7a5c33"/>
+<text x="398" y="424" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">4</text>
+<text x="48" y="462" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">json</text>
+<rect x="150" y="446" width="180" height="20" fill="#7a5c33"/>
+<text x="338" y="462" font-family="Georgia, serif" font-size="15" fill="#3a2c1c">3</text>
+<text x="48" y="438" font-family="Georgia, serif" font-size="13" fill="#6b573c">Campo numerado, contrato respeitado. Gerado pelo próprio ara467 grafico.</text>
+</svg>
