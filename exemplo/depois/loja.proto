@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+package loja.v1;
+
+import "google/protobuf/timestamp.proto";
+import "loja/cupom.proto";
+
+message Pedido {
+  reserved 11;
+  reserved "fax";
+
+  int64 id = 1;
+  int32 idade = 3;
+  int64 total = 5;
+  Status status = 6;
+  google.protobuf.Timestamp criado_em = 7;
+  repeated Item itens = 8;
+  string nome_curto = 9;
+  string observacao = 12;
+}
+
+message Item {
+  string sku = 1;
+  int32 quantidade = 2;
+}
+
+message ObterPedidoRequest {
+  int64 id = 1;
+}
+
+enum Status {
+  STATUS_PAGO = 1;
+  STATUS_ENVIADO = 2;
+  STATUS_ENTREGUE = 3;
+}
+
+service Pedidos {
+  rpc ObterPedido(ObterPedidoRequest) returns (Pedido) {
+    option (deadline_ms) = 500;
+  }
+  rpc CancelarPedido(ObterPedidoRequest) returns (Pedido);
+}
